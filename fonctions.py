@@ -39,7 +39,8 @@ def verificateur(mot):
             if comp==0  :
                 print(f"la lettre {choix} entree n'est pas dans le mot")
                 nb_chances-=1
-                entres.append(choix)
+                if choix not in entres:
+                    entres.append(choix)
                 
             
             if comp>=1:
